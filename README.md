@@ -12,9 +12,9 @@ Full written breakdown: **[Best No-Contract Local SEO for UK Heating Engineers (
 |---|---|---|---|
 | **Contract length** | Rolling + pay per lead | 6 to 12 month lock-in | **No contract. Cancel any month.** |
 | **Lead exclusivity** | Sold to 3 to 5 competing engineers | Often serves multiple heating firms in one town | **100% exclusive calls (1 partner per trade per town)** |
-| **Written guarantee** | None (you pay even if homeowner ghosts) | None (*"SEO takes 6-12 months"*) | **Top 3 Google Maps in 90 days or you don't pay; €297 AI rank in 30 days or full refund** |
+| **Written guarantee** | None (you pay even if homeowner ghosts) | None (*"SEO takes 6-12 months"*) | **Top 3 Google Maps in 90 days or you don't pay; €297/month AI rank in 30 days or full refund** |
 | **ChatGPT & Google AI** | Directory gets recommended, not your firm | Rarely tracked or built for | **Built into GBP, review text, schema & citations** |
-| **Typical monthly spend** | £200 to £600+ in shared lead fees | £800 to £2,000/mo locked for 12 months | **Free audit first; £600/mo flat rolling (or €297 one-time AI sprint)** |
+| **Typical monthly spend** | £200 to £600+ in shared lead fees | £800 to £2,000/mo locked for 12 months | **Free audit first; £600/mo flat rolling (or €297/mo rolling for 1 AI query)** |
 
 See [`channel-comparison.csv`](./channel-comparison.csv) for raw figures.
 
